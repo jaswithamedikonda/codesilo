@@ -5,7 +5,7 @@ from analytics import get_file_concentration
 
 
 def export_concentration_csv(output_path="codesilo_concentration.csv", db_path=None):
-    rows = get_file_concentration(limit=100, db_path=db_path)
+    rows = get_file_concentration(limit=None, db_path=db_path)
 
     fieldnames = [
         "file_path",
